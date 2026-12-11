@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pre-desk-pi
+# personal, kept on the device only
+config/home-widgets/timetable.json
+config/home-widgets/settings.json
+NOTES.md

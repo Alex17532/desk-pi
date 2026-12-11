@@ -1,0 +1,9 @@
+enable_uart=1
+dtparam=audio=on
+audio_pwm_mode=2
+
+# Disable onboard red PWR and green ACT LEDs
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=off
+dtparam=pwr_led_trigger=none
+dtparam=pwr_led_activelow=off

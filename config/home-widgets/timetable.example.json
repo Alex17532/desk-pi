@@ -1,0 +1,12 @@
+{
+  "0": [
+    {"start": "09:00", "end": "10:00", "subject": "Mathematics", "room": "A1"},
+    {"start": "10:00", "end": "11:00", "subject": "English", "room": "B2"}
+  ],
+  "1": [
+    {"start": "09:00", "end": "10:00", "subject": "Physics", "room": "C3"}
+  ],
+  "2": [],
+  "3": [],
+  "4": []
+}

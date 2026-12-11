@@ -1,0 +1,7 @@
+{
+  "place": "London",
+  "latitude": 51.5072,
+  "longitude": -0.1276,
+  "timezone": "Europe/London",
+  "extras": {"tuesday": ["sparx"], "monday": ["past_paper"]}
+}
